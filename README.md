@@ -311,6 +311,10 @@ If you encounter any problems or have ideas for improvement, feel free to open a
 
 ## License | 开源协议
 
-License information will be added here.
+This project is licensed under the MIT License.
 
-开源协议暂待确定。
+本项目采用 MIT 开源许可证。你可以自由使用、修改和分发本项目，但需要保留原始版权声明和许可证文本。
+
+See the [LICENSE](LICENSE) file for details.
+
+Note: Third-party libraries, AI models, and external services remain subject to their respective licenses and terms of service.
